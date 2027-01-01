@@ -11,8 +11,8 @@
 # The cask depends on the GPL engine formula, so `brew install --cask loca`
 # pulls both; the GUI finds `loca-engine` on PATH and spawns it.
 cask "loca" do
-  version "0.1.1"
-  sha256 "7b8dbdd152edbd2fec9da7233ca54050475afdba423b9df9dcabe225aa0fbb79"
+  version "0.1.2"
+  sha256 "77d2d59a1a23bc5733aeadb4ea271ef22e2fbd66640c1d505a7f878a4d6c45ee"
 
   # Hosted on the public tap repo's releases (the `Loca` monorepo is private).
   url "https://github.com/idonuntius/homebrew-loca/releases/download/v#{version}/Loca-#{version}.zip"
